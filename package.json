@@ -1,0 +1,19 @@
+{
+  "name": "oil-ops",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "engines": { "node": ">=24.12" },
+  "scripts": {
+    "dev": "concurrently -k -n ui,api \"npm run dev -w frontend\" \"npm run dev -w backend\"",
+    "type-check": "npm run type-check --workspaces",
+    "build": "npm run build --workspaces",
+    "start": "npm start -w backend",
+    "test": "npm test -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "prettier": "^3.6.2",
+    "typescript": "~6.0.0",
+    "@types/node": "^24.0.0"
+  }
+}

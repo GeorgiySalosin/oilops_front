@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SmartBox — мониторинг устройств</title>
+  </head>
+  <body>
+    <p>Запустите <code>npm run dev</code> из корня проекта и откройте <a href="http://localhost:5173/">SmartBox</a>.</p>
+    <script>
+      // Поддержка старых ссылок на макет. Точка входа Vue находится в frontend/index.html.
+      location.replace('http://localhost:5173/' + location.hash)
+    </script>
+  </body>
+</html>
